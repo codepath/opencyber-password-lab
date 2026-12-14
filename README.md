@@ -41,6 +41,10 @@ In the provided Docker container, you will find all the necessary tools and depe
 
 In addition, you may use built-in commands such as `ls`, `cd`, and `cat` to navigate and manipulate files within the container.
 
+## Acknowledgments
+
+OpenCyber Labs were made possible with support from Okta For Good Fund, a fund of Tides Foundation.
+
 ## License
 
 The code in this repo (Dockerfile, Makefile, scripts, configuration) is licensed under the **Apache License 2.0**, see [LICENSE](./LICENSE). The lab instructions and other teaching material are licensed under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**, see [LICENSE-CONTENT](./LICENSE-CONTENT).
